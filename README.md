@@ -1,88 +1,42 @@
-# Hi there, I'm Ayush Agarwal! 👋
+# Hi, I'm Ayush Agarwal 👋
 
-🚀 Frontend Developer | 💻 React.js, Next.js, TypeScript | 🎯 Focused on Building Performant & Scalable Web Apps
+**Frontend Engineer** · React · TypeScript · Next.js · based in India, open to remote and relocation
 
----
-
-## 🧑‍💻 About Me
-
-I'm a frontend engineer with **2.5+ years of hands-on experience** crafting fast, clean, and user-friendly web applications. I specialize in **React.js**, **Next.js**, **Tailwind CSS**, and **TypeScript**, with a knack for solving real-world problems through elegant and efficient UI solutions.
-
-🔧 I love transforming ideas into reality through code. Whether it's building scalable dashboards, refactoring old codebases, or enhancing UX performance — I’m all in!
-
-📈 Currently working at **Mile9**, a health-tech startup, where I’ve built a complete portfolio site, optimized core features, and designed a scalable dashboard for 10,000+ records.
-
-🔨 **Currently building:** a tool that gives your resume one permanent link: update the file, and the link never changes. Building it in public on [LinkedIn](https://www.linkedin.com/in/ayushagarwal15/).
-
-✍️ I share JavaScript & frontend concepts with 26K+ followers on LinkedIn.
+I have 3 years of experience building production web apps. At [Mile9](https://mile9.io/) I work on M9 Health, a radiology and diagnostics platform used by 150+ hospitals and diagnostic centres. I own features end to end, from API integration and UI to deployment, including a patient-records dashboard built for 10,000+ records with search, filtering and pagination.
 
 ---
 
-## 💼 Experience
+## 🚀 Featured projects
 
-### 🚀 [Mile9](https://mile9.io/) – Associate Software Engineer  
-📍 *Remote | Mar 2024 - Present*  
-- ⚙️ Refactored & optimized codebase, improving app speed by 35%  
-- 📊 Built a hospital dashboard for 10,000+ records, improving data retrieval by 40%  
-- 💡 Developed responsive company portfolio in Next.js boosting user engagement by 35%  
-- 🔁 Integrated Redux & React Query for efficient state management
-
-### 🧑‍💼 Frontend Developer Intern  
-📍 *Remote | Oct 2023 – Feb 2024*  
-- 💻 Developed 10+ key features and resolved 100+ bugs  
-- 🧪 Performed QA & testing, reducing bugs by 40%  
-- 🤝 Collaborated closely on the system architecture and component design
+| Project | What it is | Stack | Links |
+| --- | --- | --- | --- |
+| **QuickShow** | Full-stack movie ticket booking with seat selection, Stripe Checkout (webhook-confirmed payments), JWT auth and an admin dashboard | React, Tailwind CSS, Node.js, Express, MongoDB, Stripe | [Live](https://quick-show-zuez.vercel.app/) · [Code](https://github.com/AyushAgarwal15/QuickShow) |
+| **Hirix** | Job portal where candidates search, filter and apply and recruiters post jobs and review applicants | React, Tailwind CSS, Supabase, Clerk, React Hook Form | [Live](https://hirix.vercel.app/) · [Code](https://github.com/AyushAgarwal15/Hirix) |
+| **SumIt** | Article and PDF summariser with a language option and summary history; PDFs are read in the browser with pdf.js | React, TypeScript, Redux Toolkit (RTK Query) | [Live](https://sum-it-pi.vercel.app/) · [Code](https://github.com/AyushAgarwal15/SumIt) |
+| **Portfolio** | My site, with a case study for each project above | React, Vite | [ayushagarwal.online](https://www.ayushagarwal.online) · [Code](https://github.com/AyushAgarwal15/portfolio) |
 
 ---
 
-## 🚀 Projects
+## 🛠️ Tech stack
 
-### 🔹 [Hirix – Job Portal](https://hirix.vercel.app/)  
-A modern job portal to connect job seekers with employers.  
-**Tech Stack:** React.js, Tailwind CSS, Supabase, Clerk  
-**GitHub:** [Hirix Repo](https://github.com/AyushAgarwal15/Hirix)
-
-### 🔹 [SumIt – AI Article Summarizer](https://sum-it-pi.vercel.app/)  
-Summarize long articles using OpenAI in seconds. Used by 100+ users.  
-**Tech Stack:** React.js, Redux, Tailwind CSS, OpenAI API  
-**GitHub:** [SumIt Repo](https://github.com/AyushAgarwal15/SumIt)
-
----
-
-## 🛠️ Tech Stack
-
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
-![React](https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=000)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=000)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=fff)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=fff)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=fff)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=fff)
+![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=fff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=fff)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AyushAgarwal15&show_icons=true&theme=radical" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=AyushAgarwal15&theme=radical" width="48%"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushAgarwal15&layout=compact&theme=radical" width="48%"/>
-</p>
+- **Frontend:** React, Next.js, TypeScript, Redux Toolkit, React Query, Tailwind CSS, Framer Motion, React Hook Form
+- **Quality and performance:** Core Web Vitals, code splitting, accessibility basics, Jest, React Testing Library
+- **Backend (working knowledge):** Node.js, Express, MongoDB, REST APIs, JWT, Supabase
 
 ---
 
-## 📫 Get in Touch
+## 📫 Get in touch
 
-- 🌐 Portfolio: [ayushagarwal.online](https://ayushagarwal.online/)
-- 💼 LinkedIn: [@ayushagarwal15](https://www.linkedin.com/in/ayushagarwal15/)
-- 🐦 X: [@Ayush_Agg15](https://x.com/Ayush_Agg15)
+- 🌐 Portfolio: [ayushagarwal.online](https://www.ayushagarwal.online)
+- 💼 LinkedIn: [ayushagarwal15](https://www.linkedin.com/in/ayushagarwal15/)
+- 🧑‍💻 Peerlist: [ayushagarwal15](https://peerlist.io/ayushagarwal15)
 - 📬 Email: [ayushagarwal8126@gmail.com](mailto:ayushagarwal8126@gmail.com)
-
----
-
-> ✨ *“Code is not just lines, it's an experience for users.”*  
-> Let’s build something amazing together! 🌍
